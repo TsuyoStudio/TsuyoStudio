@@ -12,6 +12,27 @@
 
 <br/>
 
+<h3>PERFIL PROFISSIONAL</h3>
+
+<p><strong>Desenvolvimento de soluções digitais · Inteligência artificial aplicada · Suporte de TI · Design gráfico</strong></p>
+
+</div>
+
+Atuo em projetos pessoais de desenvolvimento de software e interfaces, com formação profissional em informática e design gráfico e capacitação complementar em inteligência artificial.
+
+- **Inteligência artificial:** IA generativa, processamento de linguagem natural, elaboração de prompts e criação de agentes com Microsoft Copilot Studio.
+- **Informática:** assistência técnica, manutenção de computadores e suporte técnico.
+- **Design gráfico:** comunicação visual, criação de interfaces e formação no pacote Adobe.
+- **Desenvolvimento:** projetos autorais, versionamento com Git/GitHub e documentação da evolução dos sistemas.
+
+**Interesses profissionais:** oportunidades júnior em IA aplicada, automação, suporte de TI e design gráfico. Projetos com código privado podem ser apresentados por meio de demonstrações e documentação pública, sem expor código proprietário.
+
+<div align="center">
+
+<p><a href="https://github.com/TsuyoStudio/ts-downloads">Conheça a página pública de downloads</a> · <a href="https://github.com/TsuyoStudio?tab=repositories">Explore os repositórios públicos</a></p>
+
+<br/>
+
 <h3>PROJETOS EM CONSTRUÇÃO</h3>
 
 <a href="https://github.com/TsuyoStudio/ts-downloads"><img src="./assets/project-hub.svg" width="49%" alt="TS HUB — launcher Windows, catálogo de jogos, biblioteca e recursos sociais" /></a>
